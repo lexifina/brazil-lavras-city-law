@@ -1,0 +1,21 @@
+{
+ "corpus": "br/minas-gerais/lavras/acts",
+ "path": "brazil/minas-gerais/lavras/acts",
+ "acts": 63,
+ "future_branch": "futuro",
+ "publisher": "Câmara Municipal de Lavras (SAPL)",
+ "name": "Lavras",
+ "code": "BR-MG-LAVRAS",
+ "language": "pt",
+ "coverage": "63 acts, 63 dated versions from 2018-02-19 to 2026-03-17; each act as enacted, later changes not applied",
+ "history": "as-enacted",
+ "history_from": "2018-02-19",
+ "record_to": "2026-11-06",
+ "checked_on": "2026-11-06",
+ "record_note": "Publisher: Câmara Municipal de Lavras (SAPL).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(igo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
